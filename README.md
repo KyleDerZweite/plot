@@ -1,4 +1,4 @@
-<p align="center"><img src=".github/readme/icon.png" width="80" height="80" alt="Plot sprout" /></p>
+<p align="center"><img src=".github/readme/icon.png" width="80" height="80" alt="Plot seedling in a wooden raised bed" /></p>
 
 <h1 align="center">Plot</h1>
 
@@ -11,7 +11,7 @@
   <a href="SECURITY.md">Security</a>
 </p>
 
-<p align="center"><img src=".github/readme/hero.webp" width="100%" alt="Define one outcome, create a repository, then prove it with a test in the first PR." /></p>
+<p align="center"><img src=".github/readme/hero.webp" width="100%" alt="A seedling, leafy greens and ripe tomatoes grow in three raised beds beside a garden shed at sunset." /></p>
 
 ## Quick start
 
