@@ -13,4 +13,4 @@ and any hard constraints. See [the handoff](AGENTS.md) for the first PR.
 ## License
 
 [MIT](LICENSE) is the default. Review the license, copyright notice and
-Kyle Hub contact addresses before publishing a project based on Plot.
+private reporting channels before publishing a project based on Plot.

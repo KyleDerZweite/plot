@@ -13,7 +13,7 @@ the repository owner unless explicitly authorized.
 ## Community handoff
 
 Before publication, confirm the license and attribution with the owner.
-Check all Kyle Hub reporting addresses and the Discord invite in the issue chooser.
+Set a working private reporting route. Add community links only when supplied.
 Retain the community links in the new README. Update the security scope,
 supported versions and accessibility notes to reflect the actual product.
 Add stack-specific Dependabot entries once the package manager is known.

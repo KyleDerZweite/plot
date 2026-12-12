@@ -2,8 +2,9 @@
 
 ## Report a vulnerability
 
-Use GitHub’s private vulnerability reporting option if enabled, or email
-[security@kylehub.dev](mailto:security@kylehub.dev). Keep sensitive details
+Use GitHub’s private vulnerability reporting option if enabled. Otherwise,
+use a private channel published by the maintainer. If none is listed, ask
+for a private channel without disclosing the issue. Keep sensitive details
 out of public issues, pull requests and Discord.
 
 Include the affected version or commit, prerequisites, a minimal reproduction
