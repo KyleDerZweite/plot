@@ -2,7 +2,8 @@
 
 ## Report a vulnerability
 
-Use [private vulnerability reporting](https://github.com/KyleDerZweite/plot/security/advisories/new).
+Open **Security → Report a vulnerability** in this repository. If unavailable,
+ask the maintainer for a private channel without sharing details.
 Keep sensitive details out of public issues and pull requests.
 
 Include the affected version or commit, prerequisites, a minimal reproduction
