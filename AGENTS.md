@@ -7,6 +7,8 @@ On a new branch, replace this guide with the product goal, hard boundaries,
 known pitfalls, exact setup and check commands, and links to deeper docs.
 Build the smallest observable user outcome and a test for it. Run the same
 checks locally and in CI. Replace the README with a working quickstart.
+Replace both images in .github/readme/ (icon.png and hero.webp), their alt text,
+and the template link. Show a real example of the project in the hero.
 Record remaining decisions in the PR. Leave publishing and deployment to
 the repository owner unless explicitly authorized.
 

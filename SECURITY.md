@@ -2,10 +2,8 @@
 
 ## Report a vulnerability
 
-Use GitHub’s private vulnerability reporting option if enabled. Otherwise,
-use a private channel published by the maintainer. If none is listed, ask
-for a private channel without disclosing the issue. Keep sensitive details
-out of public issues, pull requests and Discord.
+Use [private vulnerability reporting](https://github.com/KyleDerZweite/plot/security/advisories/new).
+Keep sensitive details out of public issues and pull requests.
 
 Include the affected version or commit, prerequisites, a minimal reproduction
 using synthetic data and the impact you observed. Remove credentials and
