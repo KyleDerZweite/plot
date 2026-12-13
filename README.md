@@ -20,7 +20,8 @@
 3. Give your agent the issue and the [handoff](AGENTS.md). Review the first PR against the outcome.
 
 The template includes community policies, issue forms and a pull request template.
-Choose the language and build tools when you know what the first test requires.
+The CI workflow runs `just setup check-all` once the project has a root `justfile`.
+Choose language-specific tools when you know what the first test requires.
 
 ## Community
 

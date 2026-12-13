@@ -20,3 +20,11 @@ Retain the community links in the new README. Update the security scope,
 supported versions and accessibility notes to reflect the actual product.
 Add stack-specific Dependabot entries once the package manager is known.
 Retire the project brief form after bootstrap if it no longer serves a purpose.
+
+## Task runner
+
+Add a root `justfile` during bootstrap. Provide `setup`, `dev`, `fmt`, `lint`,
+`test`, `build`, `check-changed`, `check-all` and `clean` as applicable.
+Keep language tools in their native manifests and use the same recipes in CI.
+Remove the two bootstrap guards in the CI workflow once the justfile exists.
+Check current stable action majors before the first push.
