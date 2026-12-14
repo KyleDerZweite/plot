@@ -1,4 +1,4 @@
-<p align="center"><img src=".github/readme/icon.png" width="72" height="72" alt="A seedling growing from a folded layer" /></p>
+<p align="center"><img src=".github/readme/emblem.png" width="108" height="108" alt="A green seedling rooted in a block of earth" /></p>
 
 <h1 align="center">Plot</h1>
 
@@ -12,7 +12,7 @@
   <a href="SECURITY.md">Security</a>
 </p>
 
-<p align="center"><img src=".github/readme/hero.webp" width="100%" alt="A seedling above curved rows of crops in ochre fields" /></p>
+<p align="center"><img src=".github/readme/hero.webp" width="100%" alt="A young oak above ground and its branching roots below" /></p>
 
 ## Quick start
 

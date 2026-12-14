@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512">
-  <title>Plot</title>
-  <rect width="100" height="100" rx="22" fill="#ffbd50"/>
-  <path fill="#133b32" d="M45 65V52Q16 52 14 25Q40 24 48 42Q52 14 85 14Q84 43 55 46V65ZM13 58L50 76L87 58V70L50 88L13 70Z"/>
-</svg>
