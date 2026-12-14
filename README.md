@@ -1,17 +1,18 @@
-<p align="center"><img src=".github/readme/icon.png" width="80" height="80" alt="Plot seedling above two stacked layers" /></p>
+<p align="center"><img src=".github/readme/icon.png" width="72" height="72" alt="A seedling growing from a folded layer" /></p>
 
 <h1 align="center">Plot</h1>
 
-<p align="center">A GitHub template for turning a project brief into a tested first change.</p>
+<p align="center">Turn a project brief into a first change you can test.</p>
 
 <p align="center">
   <a href="https://github.com/KyleDerZweite/plot/generate"><strong>Use this template</strong></a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="AGENTS.md">Agent handoff</a> ·
+  <a href="https://github.com/KyleDerZweite/garden">Garden</a> ·
   <a href="SECURITY.md">Security</a>
 </p>
 
-<p align="center"><img src=".github/readme/hero.webp" width="100%" alt="Define the outcome, use the template to create a repository and open a Project brief issue, then review the first PR against a test." /></p>
+<p align="center"><img src=".github/readme/hero.webp" width="100%" alt="A seedling above curved rows of crops in ochre fields" /></p>
 
 ## Quick start
 
