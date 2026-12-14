@@ -23,6 +23,14 @@ The template includes community policies, issue forms and a pull request templat
 The CI workflow runs `just setup check-all` once the project has a root `justfile`.
 Choose language-specific tools when you know what the first test requires.
 
+## First change
+
+Replace the template images and links with a working example. Add the root
+`justfile` and remove the bootstrap guards in CI. Use uv with a pinned
+`.python-version` for Python, or fnm with a pinned `.node-version` for Node.
+Configure Dependabot for the chosen ecosystem. Review the security contact,
+license, accessibility notes and issue forms before publishing.
+
 ## Community
 
 [Contributing](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md) ·
