@@ -1,4 +1,4 @@
-<p align="center"><img src=".github/readme/emblem.png" width="108" height="108" alt="A green seedling rooted in a block of earth" /></p>
+<p align="center"><img src=".github/readme/hero.webp" width="100%" alt="A single seedling in a freshly planted bed beside a turquoise watering can" /></p>
 
 <h1 align="center">Plot</h1>
 
@@ -11,8 +11,6 @@
   <a href="https://github.com/KyleDerZweite/garden">Garden</a> ·
   <a href="SECURITY.md">Security</a>
 </p>
-
-<p align="center"><img src=".github/readme/hero.webp" width="100%" alt="A young oak above ground and its branching roots below" /></p>
 
 ## Quick start
 
